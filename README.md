@@ -17,6 +17,7 @@ cd project
 ### To run the script, execute:
 ```bash
 python bank.py
+```
 
 ### App Output
 
@@ -26,6 +27,7 @@ python bank.py
 To run test on bank.py,and to ensure that the script functions as intended execute the following command:
 ```bash
 pytest test_bank.py
+```
 
 ### Pytest Results
 
