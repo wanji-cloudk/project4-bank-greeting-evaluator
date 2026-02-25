@@ -18,10 +18,18 @@ cd project
 ```bash
 python bank.py
 
+### App Output
+
+![Screenshot](https://raw.githubusercontent.com/wanji-cloudk/project4-bank-greeting-evaluator/main/Screenshot%202026-02-25%20132545.png)
+
 #### Running Tests
 To run test on bank.py,and to ensure that the script functions as intended execute the following command:
 ```bash
 pytest test_bank.py
+
+### Pytest Results
+
+![Pytest Results](https://raw.githubusercontent.com/wanji-cloudk/project4-bank-greeting-evaluator/main/pytest%20test_bank.py.png)
 
 #### Run Locally
 clone the project
